@@ -16,3 +16,6 @@ public class MyWorld extends World
 The first line, `import greenfoot.*;`, gives us access to Greenfoot's programming features.
 
 The rest of the code defines a "kind" (or "class") called MyWorld. Press Compile, then go to the main window. Greenfoot created a object of that kind for us. If you change the numbers in ``super(600, 400, 1);`, you can change the dimensions of our world, but let's keep it this way for now.
+
+
+
