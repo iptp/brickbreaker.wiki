@@ -25,3 +25,15 @@ class Ball extends Actor
 
 }
 ```
+This declares the Ball class as a kind of Actor. Everything we code for the ball will be within those two { } curly braces.
+```java
+class Ball extends Actor
+{
+	private int speed = 3;
+
+	void act()
+	{
+		move(speed);
+	}
+}
+```
