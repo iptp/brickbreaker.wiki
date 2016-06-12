@@ -1,3 +1,3 @@
 # Home
 
-[1](https://github.com/iptp/brickbreaker/01-ScreenAndBall)
+[1 The Screen and the Ball](https://github.com/iptp/brickbreaker/wiki/01-ScreenAndBall)
