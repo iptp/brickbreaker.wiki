@@ -1,28 +1,28 @@
-## This is WIP
+**This is work in progress!**
 ## Topics
 * Creating a new project
 * Changing the world
-  * Name
-  * Background image
   * Width and height
+  * Background image
+  * Name
 * Ball class
   * Moving foward
   * Bouncing around the screen
   * ~~Disable rotation of image~~ (too confusing)
 
-
-# The Screen and the Ball
 ## Creating your first project
 First, click *Scenario* and then *New Java Scenario...*
-	IMG scenario/new java scenario...
+    IMG scenario/new java scenario...
 Then, choose the folder where you want to create the scenario. Greenfoot will create a new folder for your scenario.
-	IMG file browser
+    IMG file browser
 At this point, the right side of the window will display the following:
-	IMG class diagram
+    IMG class diagram
+
+
 
 ## Creating the Ball
 Right-click **Actor** and click **New subclass...**. In **New class name:** write Ball, and choose **ball.png** as the default image.
-	IMG new subclass screen
+    IMG new subclass screen
 Greenfoot will create some sample code for us again. This time, let's erase everything and start from scratch.
 ```java
 import greenfoot.*;
@@ -38,9 +38,9 @@ class Ball extends Actor
 ```java
 class Ball extends Actor
 {
-	void act()
-	{
-		move(3);
-	}
+    void act()
+    {
+        move(3);
+    }
 }
 ```
