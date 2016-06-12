@@ -7,7 +7,8 @@
   * Name
 * Creating the Ball
   * Moving foward
-  * Bouncing around the screen
+  * Collision with the world edges
+  * How to bounce
   * ~~Prevent image from rotating~~ (unnecessary, complex)
 
 ## Creating your first project
