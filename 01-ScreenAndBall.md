@@ -13,22 +13,22 @@
 ## Creating your first project
 First, click *Scenario* and then *New Java Scenario...*
 
-    IMG scenario/new java scenario...
+    IMAGE scenario/new java scenario...
 
 Then, choose the folder where you want to create the scenario. Greenfoot will create a new folder for your scenario.
 
-    IMG file browser
+    IMAGE file browser
 
 At this point, the right side of the window will display the following:
 
-    IMG class diagram
+    IMAGE class diagram
 
 
 
 ## Creating the Ball
-Right-click **Actor** and click **New subclass...**. In **New class name:** write Ball, and choose **ball.png** as the default image.
+Right-click **Actor** and click **New subclass...**. In **New class name** type Ball, and choose **ball.png** as the default image.
 
-    IMG new subclass screen
+    IMAGE new subclass screen
 
 Greenfoot will create some sample code for us again. This time, let's erase everything and start from scratch.
 ```java
