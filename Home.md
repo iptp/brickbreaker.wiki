@@ -1,5 +1,5 @@
 ## Topics
-0. Creating the first project
+0. Creating the scenario
 0. Modifying the sample world
 	* Width and height
 	* Background image
@@ -13,6 +13,7 @@
 0. Bricks
 	* Aligning to the grid
 	* Basic ball collision
+	* Complicated ball collision
 0. Special bricks
 	* Metal brick
 	* Sturdy brick
