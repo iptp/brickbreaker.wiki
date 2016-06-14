@@ -1,7 +1,4 @@
-# Home
-
-Topics:
-
+## Topics
 0. Creating the first project
 0. Modifying the sample world
 	* Width and height
