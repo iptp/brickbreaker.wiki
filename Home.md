@@ -2,14 +2,39 @@
 
 Topics:
 
-0. The screen and the ball
-0. The paddle
-0. Lives and losing the ball
-0. Game over screen
-0. Bricks and brick counter
+0. Creating the first project
+0. Modifying the sample world
+	* Width and height
+	* Background image
+	* Class name
+0. Paddle
+	* Moving around
+	* Screen border collision
+0. Ball
+	* Paddle collision
+	* Screen border collison
+0. Bricks
+	* Aligning to the grid
+	* Basic ball collision
 0. Special bricks
- * Metal brick
- * Sturdy brick
- * Powerup brick
+	* Metal brick
+	* Sturdy brick
+	* Powerup brick
+0. Game statistics
+	* Ball counter
+		* Losing the ball
+		* Falling off-screen
+		* Spawning a new ball
+	* Lives
+	* Brick counter
+0. Determining game over
+	* Loss
+	* Victory
+0. Game statistics 2: Score
+	* Brick modifier
+	* Combo modifier
+	* Lost ball penalty
 0. Levels
-
+	* Simple level
+	* Complicated level
+	* Customized level

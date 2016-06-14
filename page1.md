@@ -1,15 +1,4 @@
 **Work in progress!**
-## Topics
-* Creating your first project
-* Changing the world
-  * Width and height
-  * Background image
-  * Name
-* Creating the Ball
-  * Moving foward
-  * Collision with the world edges
-  * How to bounce
-  * ~~Prevent image from rotating~~ (unnecessary, complex)
 
 ## Creating your first project
 First, click *Scenario* and *New Java Scenario...*. Then, choose where you want to create the scenario. Greenfoot will create a new folder for the scenario.
@@ -19,9 +8,15 @@ First, click *Scenario* and *New Java Scenario...*. Then, choose where you want 
 At this point, the right side of the window will display the following diagram:
 
     IMAGE class diagram
+**World** and **Actor** are part of Greenfoot. We can see the utilities they provide by double-clicking or by right-click -> *Open Documentation*.
+**MyWorld** is an auto-generated example that we can edit.
 
 ## Changing the world
-Nothing?
+Double-click **MyWorld** to open the code editor.
+
+    IMAGE MyWorld
+
+**TODO** describe how to change dimensions and class name here
 
 ## Creating the Ball
 Right-click **Actor** and click **New subclass...**. In **New class name** type Ball, and choose **ball.png** as the default image.
@@ -36,16 +31,10 @@ This statement gives us access to Greenfoot's utilities, such as World and Actor
 ```java
 class Ball extends Actor
 {
-
-}
-```
-
-```java
-class Ball extends Actor
-{
     void act()
     {
         move(3);
     }
 }
 ```
+Here we declare **Ball** as a kind of **Actor**
