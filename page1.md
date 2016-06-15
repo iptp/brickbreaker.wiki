@@ -11,10 +11,29 @@ At this point, the right side of the window will display the following diagram:
 **World** and **Actor** are part of Greenfoot. We can see the utilities they provide by double-clicking or by right-click -> *Open Documentation*.
 **MyWorld** is an auto-generated sample that we can edit. For now, it only creates a 600 pixels wide by 400 pixels tall world with no background image.
 
+*NOTE copy images to scenario's image folder*
+
 ## Modifying the sample world
 Double-click **MyWorld** to open the code editor.
 
     IMAGE MyWorld
 
-*Label* is a procedure that creates a MyWorld object. We can set the world's 
+`public MyWorld()` is a procedure that creates a MyWorld object. The numbers inside `super(600, 400, 1);` define the dimensions of the world. For instance, `super(900, 600, 1)` will create a 900 tiles wide by 600 tiles tall world. The third value is the width and height in pixels of a single tile.
+To change the background image, we can use `setBackgroundImage`:
+```java
+public MyWorld()
+{
+	super(900, 600);
+	setBackgroundImage("background.png");
+}
+```
+You can replace *background.png* for any other file inside the scenario's *images* folder. We can also change the default background image by going to the main window, right-clicking *MyWorld* and then going to *Set Image...*. The *Scenario images* panel lists the images that are inside the *images* folder. The other panels lists the sample images that come with Greenfoot.
+Now, let's rename the world class to fit our game more. Replace the two instances of *MyWorld* with *BrickBreaker*:
+```java
+public class BrickBreaker extends World
+{
+	public BrickBreaker()
+	{
+```
 
+*NOTE explain comments?*

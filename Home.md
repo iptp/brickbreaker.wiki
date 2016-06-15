@@ -4,13 +4,13 @@
 	* Width and height
 	* Background image
 	* Class name
-0. Paddle
+0. The Paddle
 	* Moving around
 	* Screen border collision
-0. Ball
+0. The Ball
 	* Paddle collision
 	* Screen border collison
-0. Bricks
+0. The Brick
 	* Aligning to the grid
 	* Basic ball collision
 	* Complicated ball collision
