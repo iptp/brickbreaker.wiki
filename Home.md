@@ -21,7 +21,6 @@
 0. Game statistics
 	* Ball counter
 		* Losing the ball
-		* Falling off-screen
 		* Spawning a new ball
 	* Lives
 	* Brick counter
