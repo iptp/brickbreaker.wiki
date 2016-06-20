@@ -34,14 +34,37 @@ Let's create our first actor class, the Ball. Right-click *Actor* and click *New
 	IMAGE new subclass
 
 Don't forget to choose an appropriate image.
+
 ```java
 public class Ball extends World
 {
 	private int speed = 4;
 
-	public void act()
+	public Ball(int angle)
 	{
-		move(speed);
+		setRotation(angle);
 	}
 }
+```
+```java
+public void act()
+{
+	int angle = getRotation();
+	if(getX() <= 0)
+		setRotation(-angle);
+	if(getX() >= getWorld().getWidth() - 1)
+		setRotation(-angle);
+	
+	move(speed);
+}
+```
+```java
+private int radius = 11;
+private int speed = 4;
+```
+```java
+if(getX() - radius <= 0)
+	setRotation(-angle);
+if(getX() + radius >= getWorld().getWidth() - 1)
+	setRotation(-angle);
 ```
