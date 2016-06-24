@@ -61,12 +61,12 @@ Will make the actor move if x equals 3. Some other comparison operators are:
 
 | Operator | Meaning |
 | --- | ---:|
-| a == b | 1|
-| a != b | 2 |
-| a &lt b | 3 |
-| a &gt b | 4 |
-| a &lt= b | 5 |
-| a &gt= b| 6 |
+| `a == b` | 1|
+| `a != b` | 2 |
+| `a < b` | 3 |
+| `a > b` | 4 |
+| `a <= b` | 5 |
+| `a >= b` | 6 |
 
 ```java
 public void act()
