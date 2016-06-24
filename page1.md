@@ -37,11 +37,11 @@ You'll notice when the ball hits the wall, it won't bounce or turn at all, it'll
 0. Determine if it is touching any of the edges of the screen
 0. Make it bounce in the correct direction, based on which edge it hit
 
-### How to use an actor's position?
+### How to determine an Actor's position?
 
 	IMAGE how screen coordinates work (simple X, Y axes)
 
-You can use getX() an getY() to retrieve an Actor's vertical and horizontal coordinates respectively. The X coordinate of the left edge fo the screen is 0, and the X of the right edge is width - 1. Similarly, the Y coordinate of the top edge is 0 and the Y of the bottom edge is height - 1.
+You can use getX() and getY() to retrieve an Actor's vertical and horizontal coordinates respectively. The X coordinate of the left edge fo the screen is 0, and the X of the right edge is width - 1. Similarly, the Y coordinate of the top edge is 0 and the Y of the bottom edge is height - 1.
 
 	IMAGE example of screen coordinates
 
@@ -52,30 +52,38 @@ You can use getX() an getY() to retrieve an Actor's vertical and horizontal coor
 | X | width - 1 | Touching right edge |
 | Y | height - 1 | Touching bottom edge |
 
-We can use == to determine if two expressions are equal. For instance,
+We can use `if(condition) { ... }` to execute some code only when the condition is satisfied. For instance,
 ```java
 if(x == 3)
+{
 	move(1);
+}
 ```
-Will make the actor move if x equals 3. Some other comparison operators are:
+Will make the actor move if x equals 3. 
 
 | Operator | Meaning |
 | --- | ---:|
-| `a == b` | 1|
-| `a != b` | 2 |
-| `a < b` | 3 |
-| `a > b` | 4 |
-| `a <= b` | 5 |
-| `a >= b` | 6 |
+| `a == b` | a equals b |
+| `a != b` | a is not equal to b |
+| `a < b` | a is less than b |
+| `a > b` | a is greater than b |
+| `a <= b` | a is less than or equal to b |
+| `a >= b` | 6 is greater than or equal to b|
+
+To make the actor bounce on the left and right edges, we can do:
 
 ```java
 public void act()
 {
-	int angle = getRotation();
-	if(getY() <= 0)
-		setRotation(-angle);
-	if(getY() >= getWorld().getHeight() - 1)
-		setRotation(-angle);
+	if(getX() == 0)
+	{
+		setRotation(180 - getRotation());
+	}
+
+	if(getX() == getWorld().getWidth() - 1)
+	{
+		setRotation(180 - getRotation());
+	}
 	
 	move(speed);
 }
