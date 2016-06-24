@@ -45,8 +45,6 @@ You can use getX() an getY() to retrieve an Actor's vertical and horizontal coor
 
 	IMAGE example of screen coordinates
 
-getX() and getY() return the coordinates of the center of the Actor.
-
 | Coordinate | Value | Situation |
 | --- | --- | ---:|
 | X | 0 | Touching left edge |
@@ -54,7 +52,20 @@ getX() and getY() return the coordinates of the center of the Actor.
 | X | width - 1 | Touching right edge |
 | Y | height - 1 | Touching bottom edge |
 
-
+We can use == to determine if two expressions are equal. For instance,
+```java
+if(x == 3)
+	move(1);
+```
+Will make the actor move if x equals 3. Some other comparison operators are:
+| Operator | Meaning |
+| --- | ---:|
+| a == b | |
+| a != b | |
+| a &lt b | |
+| a &gt b| |
+| a &lt= b | |
+| a &gt= b| |
 
 ```java
 public void act()
