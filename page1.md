@@ -47,8 +47,8 @@ You can use getX() an getY() to retrieve an Actor's vertical and horizontal coor
 
 getX() and getY() return the coordinates of the center of the Actor.
 
-| Coord | Value | Situation |
-| --- | --- | --- |
+| Coordinate | Value | Situation |
+| --- | --- | ---:|
 | X | 0 | Touching left edge |
 | Y | 0 | Touching top edge |
 | X | width - 1 | Touching right edge |
