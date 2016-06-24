@@ -29,6 +29,33 @@ public class Ball extends Actor
 	}
 }
 ```
+The code above defines a Ball that moves 4 tiles per frame. The code within the act() method is called every frame on every Actor within the world.
+move(n) is an Actor method that makes the actor move n tiles in its current facing direction.
+
+You'll notice when the ball hits the wall, it won't bounce or turn at all, it'll stay there. Our first challenge is to make a ball that can bounce around the screen. For that, we need to:
+0. Determine the ball's position and radius
+0. Determine if it is touching any of the edges of the screen
+0. Make it bounce in the correct direction, based on which edge it hit
+
+### How to use an actor's position?
+
+	IMAGE how screen coordinates work (simple X, Y axes)
+
+You can use getX() an getY() to retrieve an Actor's vertical and horizontal coordinates respectively. The X coordinate of the left edge fo the screen is 0, and the X of the right edge is width - 1. Similarly, the Y coordinate of the top edge is 0 and the Y of the bottom edge is height - 1.
+
+	IMAGE example of screen coordinates
+
+getX() and getY() return the coordinates of the center of the Actor.
+
+| Coord | Value | Situation |
+| --- | --- | --- |
+| X | 0 | Touching left edge |
+| Y | 0 | Touching top edge |
+| X | width - 1 | Touching right edge |
+| Y | height - 1 | Touching bottom edge |
+
+
+
 ```java
 public void act()
 {
