@@ -58,12 +58,13 @@ if(x == 3)
 	move(1);
 ```
 Will make the actor move if x equals 3. Some other comparison operators are:
+
 | Operator | Meaning |
 | --- | ---:|
 | a == b | 1|
 | a != b | 2 |
 | a &lt b | 3 |
-| a &gt b| 4 |
+| a &gt b | 4 |
 | a &lt= b | 5 |
 | a &gt= b| 6 |
 
