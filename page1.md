@@ -1,5 +1,5 @@
 **Work in progress!**
-jv
+
 ## Creating the scenario
 First, click *Scenario* and *New Java Scenario...*. Then, choose where you want to create the scenario. Greenfoot will create a new folder for the scenario.
 
@@ -46,7 +46,7 @@ You can use getX() and getY() to retrieve an Actor's vertical and horizontal coo
 	IMAGE example of screen coordinates
 
 | Coordinate | Value | Situation |
-| --- | --- | ---:|
+| --- | --- |:---:|
 | X | 0 | Touching left edge |
 | Y | 0 | Touching top edge |
 | X | width - 1 | Touching right edge |
@@ -59,7 +59,7 @@ if(x == 3)
 	move(1);
 }
 ```
-Will make the actor move if x equals 3. 
+Will make the actor move if x equals 3. To compare two values, we can use the following operators:
 
 | Operator | Meaning |
 | --- | ---:|
@@ -70,7 +70,7 @@ Will make the actor move if x equals 3.
 | `a <= b` | a is less than or equal to b |
 | `a >= b` | 6 is greater than or equal to b|
 
-To make the actor bounce on the left and right edges, we can do:
+To make the actor bounce when its center touches the left or right edges, we can do:
 
 ```java
 public void act()
@@ -89,7 +89,7 @@ public void act()
 }
 ```
 
-
+	IMAGE explain why 180 - angle
 
 ```java
 public class Ball extends Actor
